@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        class Cepa {
+            fruto; // del 0 al 100
+
+            constructor(fruto = 100) {
+                this.fruto = fruto;
+            }
+            getFruto() {
+                return this.fruto;
+            }
+            setFruto(fruto) {
+                this.fruto = fruto;
+            }
+        }
+
+        class Remolque {
+            cantidadFruto;
+
+            constructor() {
+                this.cantidadFruto = 0;
+            }
+            rellenar(fruto) {
+                this.cantidadFruto += fruto;
+            }
+            vaciar() {
+                this.cantidadFruto = 0;
+            }
+        }
+
+        class Vendimiador {
+            nombre;
+
+
+            constructor(nombre) {
+                this.nombre = nombre;
+            }
+            vendimiar(cepa, remolque) {
+                remolque.rellenar(cepa.getFruto());
+            }
+        }
+
+        const remolque = new Remolque;
+        const vendimiador = new Vendimiador("gabriel");
+        const cepa1 = new Cepa(45);
+        const cepa2 = new Cepa(75);
+        const cepa3 = new Cepa();
+
+
+
+    </script>
+</head>
+
+<body>
+    <input type="text" name="cepa1" />
+    <input type="text" name="cepa2" />
+    <input type="text" name="cepa3" />
+    <input type="text" name="vendimiador" />
+
+
+
+</body>
+<script>
+    document.querySelector("[name='cepa1']").value = cepa1.getFruto();
+    document.querySelector("[name='cepa2']").value = cepa2.getFruto();
+    document.querySelector("[name='cepa3']").value = cepa3.getFruto();
+
+
+    console.log(a)
+</script>
+
+</html>
